@@ -1,7 +1,7 @@
 # IRIS social config (TOML format). Shareable: contains no personal settings.
 format = "sc-social-overlay"
 format_version = 1
-iris_version = "2.1.0"
+iris_version = "2.3.0"
 orgs_main_org_only = true
 org_rules_main_org_only = true
 
@@ -28,7 +28,7 @@ color = "Red"
 
 [[orgs]]
 sid = "RETSQUAD"
-priority = 3
+priority = 4
 color = "Green"
 
 [[orgs]]
@@ -40,6 +40,11 @@ color = "Red"
 sid = "388"
 priority = 2
 color = "Orange"
+
+[[orgs]]
+sid = "HLNG"
+priority = 3
+color = "Blue"
 
 [[org_rules]]
 kind = "archetype"
