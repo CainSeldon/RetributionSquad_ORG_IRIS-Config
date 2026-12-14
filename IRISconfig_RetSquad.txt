@@ -21,6 +21,18 @@ color = "Red"
 handle = "CrimsonLightning"
 color = "Red"
 
+[[players]]
+handle = "TatianaLasiter"
+color = "Blue"
+
+[[players]]
+handle = "Lem0nteaGG"
+color = "Blue"
+
+[[players]]
+handle = "PugGO"
+color = "Blue"
+
 [[orgs]]
 sid = "GRIEFERNET"
 priority = 1
@@ -45,6 +57,21 @@ color = "Orange"
 sid = "HLNG"
 priority = 3
 color = "Blue"
+
+[[orgs]]
+sid = "RGUARD"
+priority = 3
+color = "Blue"
+
+[[orgs]]
+sid = "BVL"
+priority = 1
+color = "Red"
+
+[[orgs]]
+sid = "NACHTHEXEN"
+priority = 1
+color = "Red"
 
 [[org_rules]]
 kind = "archetype"
